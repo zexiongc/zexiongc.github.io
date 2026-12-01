@@ -1,0 +1,183 @@
+/* Academic homepage style, in the spirit of Jon Barron's template */
+:root {
+  --accent: #1a5fb4;
+  --accent-hover: #f09228;
+  --text: #222;
+  --muted: #666;
+  --rule: #e6e6e6;
+  --highlight: #fffbe6;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--text);
+  font-family: "Lato", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover, a:focus { color: var(--accent-hover); }
+
+.page {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 28px 20px 40px;
+}
+
+/* ---------- header ---------- */
+.intro {
+  display: flex;
+  gap: 36px;
+  align-items: center;
+  padding: 12px 0 8px;
+}
+.intro-text { flex: 1 1 auto; }
+.name {
+  font-size: 34px;
+  font-weight: 400;
+  text-align: center;
+  margin: 0 0 14px;
+}
+.intro-text p { margin: 0 0 12px; }
+.links {
+  text-align: center;
+  margin-top: 6px;
+}
+.links a { margin: 0 4px; }
+.links .sep { color: #bbb; }
+
+.photo {
+  flex: 0 0 210px;
+}
+.photo img {
+  width: 210px;
+  height: 210px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+}
+
+/* ---------- sections ---------- */
+h2 {
+  font-size: 22px;
+  font-weight: 400;
+  margin: 34px 0 10px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--rule);
+}
+.section-note { color: var(--muted); margin: 0 0 8px; font-size: 14px; }
+
+/* ---------- news ---------- */
+.news { list-style: none; padding: 0; margin: 0; }
+.news li {
+  display: flex;
+  gap: 14px;
+  padding: 3px 0;
+}
+.news .date {
+  flex: 0 0 82px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.news .hidden { display: none; }
+.news.expanded .hidden { display: flex; }
+.toggle {
+  background: none;
+  border: none;
+  color: var(--accent);
+  cursor: pointer;
+  font: inherit;
+  padding: 4px 0;
+}
+.toggle:hover { color: var(--accent-hover); }
+
+/* ---------- paper / project entries ---------- */
+.entry {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  padding: 16px 12px;
+  margin: 0 -12px;
+  border-radius: 6px;
+}
+.entry.highlight { background: var(--highlight); }
+.thumb {
+  flex: 0 0 200px;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 4px;
+  background: #fff;
+}
+.thumb img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+.thumb.dark { background: #0b0b0b; }
+.thumb a { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; }
+.thumb.video { background: #000; }
+.thumb.video iframe { width: 100%; height: 100%; border: 0; display: block; }
+.thumb.cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.details { flex: 1 1 auto; }
+.title {
+  font-weight: 700;
+  font-size: 16px;
+  display: inline-block;
+  margin-bottom: 2px;
+}
+.authors { margin: 2px 0; }
+.authors .me { font-weight: 700; }
+.venue { font-style: italic; }
+.badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  color: #b4400a;
+  background: #fff1e6;
+  border-radius: 3px;
+  padding: 0 6px;
+  margin-left: 6px;
+  font-style: normal;
+}
+.entry-links { margin: 4px 0 6px; }
+.entry-links a + a::before {
+  content: "/";
+  color: #bbb;
+  margin: 0 6px;
+}
+.details p.desc { margin: 4px 0 0; }
+
+/* ---------- plain lists ---------- */
+ul.plain { margin: 6px 0 0; padding-left: 20px; }
+ul.plain li { margin: 3px 0; }
+
+/* ---------- footer ---------- */
+footer {
+  margin-top: 40px;
+  padding-top: 12px;
+  border-top: 1px solid var(--rule);
+  font-size: 13px;
+  color: var(--muted);
+  text-align: right;
+}
+
+/* ---------- mobile ---------- */
+@media (max-width: 680px) {
+  .intro { flex-direction: column-reverse; gap: 16px; }
+  .photo { flex-basis: auto; }
+  .photo img { width: 160px; height: 160px; }
+  .entry { flex-direction: column; align-items: flex-start; gap: 10px; }
+  .thumb { flex-basis: auto; width: 100%; height: 200px; }
+  .news .date { flex-basis: 70px; }
+}

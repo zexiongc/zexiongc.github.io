@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zexiong Chen</title>
+  <meta name="description" content="Zexiong Chen: robot design, control and planning. University of Michigan.">
+  <meta name="author" content="Zexiong Chen">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+<div class="page">
+
+  <!-- ===================== INTRO ===================== -->
+  <div class="intro">
+    <div class="intro-text">
+      <h1 class="name">Zexiong Chen</h1>
+      <p>
+        I recently completed my M.S. in Robotics at the
+        <a href="https://robotics.umich.edu/">University of Michigan</a>, where I worked with
+        <a href="https://robotics.umich.edu/people/faculty/xiaonan-sean-huang/">Prof. Xiaonan (Sean) Huang</a> in the Hybrid Dynamics Robotics Lab.
+        I also work closely with <a href="https://samueli.ucla.edu/people/m-khalid-jawed/">Prof. M. Khalid Jawed</a> at UCLA.
+        Before that, I received my B.S.E. in Robotics from Michigan, <em>magna cum laude</em>.
+      </p>
+      <p>
+        My research focuses on the <strong>co-design of robot hardware and autonomy</strong>.
+        I am interested in how a robot's <strong>mechanical structure, materials, and sensing</strong> shape both what it can physically do
+        and how difficult it is to <strong>plan and control</strong>.
+        Rather than treating the body as a fixed platform for algorithms, I study how <strong>compliance, nonlinear dynamics, and contact</strong>
+        can be <strong>exploited by planning and control</strong>, and how the <strong>needs of autonomy</strong> can in turn <strong>guide mechanical design</strong>.
+      </p>
+      <p class="links">
+        <a id="email-link" href="#" data-user="zexiongc" data-domain="umich.edu" title="zexiongc [at] umich [dot] edu">Email</a> <span class="sep">/</span>
+        <a href="Zexiong_Chen_CV.pdf">CV</a> <span class="sep">/</span>
+        <a href="https://scholar.google.com/citations?user=nRJ_qeAAAAAJ&amp;hl=en">Google Scholar</a> <span class="sep">/</span>
+        <a href="https://github.com/zexiongc">GitHub</a>
+      </p>
+    </div>
+    <div class="photo">
+      <img src="images/profile.jpg?v=2" alt="Photo of Zexiong Chen">
+    </div>
+  </div>
+
+  <!-- ===================== NEWS ===================== -->
+  <h2>News</h2>
+  <ul class="news" id="news">
+    <li><span class="date">Sep 2026</span>
+      <span>Our hopping and swimming helical-limb robot is published in <em>Science Advances</em>, with coverage by
+        <a href="https://news.umich.edu/small-robot-propulsion-low-power-twisting-enables-hopping-swimming/">University of Michigan News</a> and
+        <a href="https://news.engin.umich.edu/2026/09/small-robot-propulsion-low-power-twisting-enables-hopping-swimming/">Michigan Engineering</a>.</span></li>
+    <li><span class="date">Jun 2026</span>
+      <span><strong>SPPIRO</strong> is published in <em>npj Robotics</em> and selected as a <strong>Featured Paper</strong>, with coverage by
+        <a href="https://www.azorobotics.com/News.aspx?newsID=16420">AZoRobotics</a> and
+        <a href="https://robotics.umich.edu/news/2026/sppiro-earthworm-pipe-robot/">Michigan Robotics</a>.</span></li>
+    <li><span class="date">Nov 2025</span>
+      <span>Our survey on discrete differential geometry for flexible systems is accepted to <em>Extreme Mechanics Letters</em>.</span></li>
+    <li class="hidden"><span class="date">Oct 2025</span>
+      <span>Presented SPPIRO at the Society of Engineering Science (SES) Annual Technical Meeting in Atlanta.</span></li>
+    <li class="hidden"><span class="date">May 2025</span>
+      <span>Graduated with a B.S.E. in Robotics, <em>magna cum laude</em>.</span></li>
+    <li class="hidden"><span class="date">Apr 2025</span>
+      <span>Presented SPPIRO at IEEE RoboSoft 2025 in Lausanne, Switzerland.</span></li>
+  </ul>
+  <button class="toggle" id="news-toggle" type="button">More &darr;</button>
+
+  <!-- ===================== RESEARCH ===================== -->
+  <h2>Research</h2>
+  <p class="section-note">* equal contribution &nbsp; &dagger; corresponding author</p>
+
+  <div class="entry highlight">
+    <div class="thumb dark"><img src="images/hopper_backflip.gif" alt="Helical-limb robot doing a backflip"></div>
+    <div class="details">
+      <a class="title" href="https://doi.org/10.1126/sciadv.aeh2779">Geometry-Controlled Instability Pathway Selection in Elastic Helices Enables Fast, Efficient Robotic Locomotion</a>
+      <div class="authors">Dezhong Tong*, Jiaqi Wang*, <span class="me">Zexiong Chen</span>, Andy Borum, Weicheng Huang, Xiaonan Huang&dagger;, M. Khalid Jawed&dagger;</div>
+      <div><span class="venue">Science Advances</span>, 2026</div>
+      <div class="entry-links">
+        <a href="https://doi.org/10.1126/sciadv.aeh2779">paper</a>
+        <a href="https://news.umich.edu/small-robot-propulsion-low-power-twisting-enables-hopping-swimming/">U-M News</a>
+        <a href="https://news.engin.umich.edu/2026/09/small-robot-propulsion-low-power-twisting-enables-hopping-swimming/">Michigan Engineering</a>
+      </div>
+      <p class="desc">An untethered robot hops across diverse terrains, turns, swims, and even backflips, driven by snap-through buckling of a super-elastic helical limb, with a cost of transport (&asymp;5) comparable to animals. I led system integration: PCBs, embedded firmware, controller design, and experiments.</p>
+    </div>
+  </div>
+
+  <div class="entry highlight">
+    <div class="thumb dark"><img src="images/sppiro_climb.gif?v=2" alt="SPPIRO climbing up a vertical pipe and turning into a horizontal pipe at a T-junction"></div>
+    <div class="details">
+      <a class="title" href="https://doi.org/10.1038/s44182-026-00093-0">SPPIRO: A Soft, Power-autonomous, Proprioceptive In-pipe Robot for Adaptive Inspection in Complex Pipeline Environments</a>
+      <div class="authors"><span class="me">Zexiong Chen</span>, Xinqi Zhang, Jiaqi Wang, Xiaonan Huang&dagger;</div>
+      <div><span class="venue">npj Robotics</span>, 2026 <span class="badge">Featured Paper</span></div>
+      <div class="entry-links">
+        <a href="https://doi.org/10.1038/s44182-026-00093-0">paper</a>
+        <a href="https://www.azorobotics.com/News.aspx?newsID=16420">AZoRobotics</a>
+        <a href="https://robotics.umich.edu/news/2026/sppiro-earthworm-pipe-robot/">Michigan Robotics</a>
+      </div>
+      <p class="desc">A fully untethered soft robot built from Kresling origami actuators. It steers in any direction, adapts to pipes 140&ndash;200&nbsp;mm in diameter, reconstructs its own shape and the pipe's, and moves through 90&deg; turns and T-junctions at up to 9.5&nbsp;mm/s, faster than prior untethered soft in-pipe robots.</p>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="thumb"><img src="images/ddg_survey.jpg" alt="Overview figure of DDG-based simulations"></div>
+    <div class="details">
+      <a class="title" href="https://doi.org/10.1016/j.eml.2025.102430">Discrete Differential Geometry for Simulating Nonlinear Behaviors of Flexible Systems: A Survey</a>
+      <div class="authors">Dezhong Tong, Andrew Choi, Jiaqi Wang, Weicheng Huang, <span class="me">Zexiong Chen</span>, Jiahao Li, Xiaonan Huang, Mingchao Liu&dagger;, Huajian Gao&dagger;, K. Jimmy Hsia&dagger;</div>
+      <div><span class="venue">Extreme Mechanics Letters</span>, 2026</div>
+      <div class="entry-links">
+        <a href="https://doi.org/10.1016/j.eml.2025.102430">paper</a>
+      </div>
+      <p class="desc">A survey of discrete differential geometry methods for simulating rods, ribbons, plates, and shells, with applications from mechanics to soft robotics.</p>
+    </div>
+  </div>
+
+  <!-- ===================== PROJECTS ===================== -->
+  <h2>Open-Source Projects</h2>
+
+  <div class="entry">
+    <div class="thumb dark"><img src="images/pr2_manipulation.gif" alt="PR2 picking up a lying object, reorienting it, and placing it upright in MuJoCo"></div>
+    <div class="details">
+      <a class="title" href="https://github.com/zexiongc/pr2-algorithmic-manipulation">PR2 Algorithmic Manipulation: A System-Level Tutorial for Autonomous Manipulation</a>
+      <div class="entry-links">
+        <a href="https://github.com/zexiongc/pr2-algorithmic-manipulation">code</a>
+        <a href="https://github.com/zexiongc/pr2-algorithmic-manipulation/blob/main/report/main.pdf">report</a>
+        <a href="https://berenson.robotics.umich.edu/courses/fall2025iar/index.html">course</a>
+      </div>
+      <p class="desc">An educational, end-to-end simulation that brings together what I learned in <a href="https://berenson.robotics.umich.edu/courses/fall2025iar/index.html">EECS 465 / ROB 422 (Introduction to Algorithmic Robotics)</a> in one system. A PR2 arm in MuJoCo perceives an object with RGB-D, selects a grasp with friction-cone analysis, plans with IK and bidirectional RRT, tracks with MPC, and estimates pose and slip with a Kalman filter to pick, reorient, and place it. Each module is documented with derivations, tests, and a full report.</p>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="thumb"><img src="images/xpbd_adhesive_lift.gif" alt="XPBD simulation of an adhesive plate flipping a soft block"></div>
+    <div class="details">
+      <a class="title" href="https://github.com/zexiongc/xpbd-soft-block-2d">XPBD Soft Block 2D: A Simulator for Soft and Adhesive Manipulation</a>
+      <div class="entry-links"><a href="https://github.com/zexiongc/xpbd-soft-block-2d">code</a></div>
+      <p class="desc">A 2D simulator of a soft elastic block that a disk or plate tool can push, press, peel, and flip. It uses substepped Extended Position-Based Dynamics (XPBD), with Coulomb friction and adhesion that can break and re-form. Includes validation scripts, regression tests, and an interactive viewer.</p>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="thumb"><img src="images/control_double_cartpole.gif" alt="Double cart-pole swing-up with iLQR then LQR"></div>
+    <div class="details">
+      <a class="title" href="https://github.com/zexiongc/control_planning_notebook">Control &amp; Motion Planning Tutorials</a>
+      <div class="entry-links"><a href="https://github.com/zexiongc/control_planning_notebook">code</a></div>
+      <p class="desc">Hands-on tutorials that implement controllers and planners from scratch in pure NumPy. Controllers: PID, LQR, MPC, iLQR, NMPC, and MPPI. Planners: Dijkstra, A*, RRT, RRT*, RRT-Connect, and kinodynamic RRT. Demos include cart-pole and double cart-pole swing-up and unicycle tracking.</p>
+    </div>
+  </div>
+
+  <h2>Course Projects</h2>
+
+  <div class="entry">
+    <div class="thumb"><img src="images/rob550_combined.gif" alt="MBot driving autonomously, then an RX200 arm picking up a clicked block"></div>
+    <div class="details">
+      <span class="title">Autonomous Mobile Robot and Vision-Guided Manipulation</span>
+      <div class="authors"><span class="me">Zexiong Chen</span>, with Yu-Chieh Li, Michael Gareau, Elissa Cimino (MBot) and Jianyu Tu, Thomas Joseph (Armlab)</div>
+      <div><span class="venue">ROB 550: Robotic Systems Lab</span>, University of Michigan (team projects)</div>
+      <div class="entry-links">
+        <a href="reports/ROB550_MBot_Report.pdf">MBot report</a>
+        <a href="reports/ROB550_Armlab_Final_Report.pdf">Armlab report</a>
+      </div>
+      <p class="desc"><strong>MBot:</strong> a full autonomy stack for a ROS&nbsp;2 differential-drive robot, including feedforward + PID wheel control with gyrodometry, LiDAR SLAM with Monte Carlo localization, A* planning with frontier-based exploration, and a custom lead-screw forklift for stacking AprilTag-labeled crates.
+      <br><strong>Armlab:</strong> camera calibration, forward and inverse kinematics, block detection, and motion planning for a 5-DOF RX200 arm, so that clicking a block in the camera view sends the arm to grasp it.</p>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="thumb"><a href="https://www.youtube.com/watch?v=VHxJDZRUmX0"><img src="images/hovercraft_rrt_execution.gif" alt="Hovercraft executing the smoothed kinodynamic RRT trajectory in PyBullet"></a></div>
+    <div class="details">
+      <span class="title">Kinodynamic RRT for Hovercraft Navigation</span>
+      <div class="entry-links">
+        <a href="https://www.youtube.com/watch?v=VHxJDZRUmX0">video</a>
+        <a href="https://drive.google.com/file/d/1OTfBIP6WVKCs4tOjEgDuEjld2UXhq9oF/view">report</a>
+      </div>
+      <p class="desc">Implemented kinodynamic RRT with a shortcut-smoothing variant to produce smooth hovercraft trajectories, tested in PyBullet.</p>
+    </div>
+  </div>
+
+  <!-- ===================== SERVICE ===================== -->
+  <h2>Talks &amp; Service</h2>
+  <ul class="plain">
+    <li>Talk on SPPIRO at <strong>IEEE RoboSoft 2025</strong>, Lausanne, Switzerland</li>
+    <li>Talk on SPPIRO at the <strong>Society of Engineering Science (SES) 2025</strong> Annual Technical Meeting, Atlanta, GA</li>
+    <li>Reviewer, <strong>IEEE RoboSoft 2026</strong></li>
+  </ul>
+
+  <footer>
+    Last updated: Nov 2026 &middot; Design adapted from <a href="https://jonbarron.info/">Jon Barron's website</a>
+  </footer>
+</div>
+
+<script>
+  (function () {
+    var a = document.getElementById('email-link');
+    if (!a) return;
+    a.href = 'mailto:' + a.dataset.user + '@' + a.dataset.domain;
+  })();
+  (function () {
+    var list = document.getElementById('news');
+    var btn = document.getElementById('news-toggle');
+    if (!list.querySelector('.hidden')) { btn.style.display = 'none'; return; }
+    btn.addEventListener('click', function () {
+      var open = list.classList.toggle('expanded');
+      btn.innerHTML = open ? 'Less &uarr;' : 'More &darr;';
+    });
+  })();
+</script>
+</body>
+</html>
